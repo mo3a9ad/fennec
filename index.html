@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <title>الفنك المتجول</title>
 <meta name="claude:search" content="لعبة جري ثلاثية الأبعاد بلا نهاية: فنك رحّالة يجري ويقفز بين السيارات عبر ولايات الجزائر الـ69، مع خريطة رادار ودرع ولحم للمتابعة وألبوم بطاقات للولايات وتحدي الأصدقاء. A 3D endless runner in Arabic: steer and jump a fennec fox through traffic across all 69 Algerian wilayas, with a live mini-map, shields, continues, a collectible card album and friend challenges by link.">
+<meta property="og:title" content="الفنك المتجول"><meta property="og:description" content="اجرِ مع الفنك عبر ولايات الجزائر الـ69. إلى أي ولاية تصل؟"><meta property="og:type" content="website"><meta property="og:url" content="https://mo3a9ad.github.io/fennec/"><meta property="og:image" content="https://mo3a9ad.github.io/fennec/fennec-card.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -58,7 +59,7 @@ h1{font-size:clamp(46px,13vw,76px);line-height:1;margin:0;color:#fff;text-shadow
 .card strong{font:400 28px/1.15 Lalezar,Tajawal,sans-serif;color:#0b6b3f}
 .card p{margin:0;font-size:16px}
 .way{display:flex;gap:4px;margin:4px 0}.way i{flex:1;height:9px;border-radius:5px;background:#3a1a1030}.way i.on{background:#0b8a4b}
-.main{display:flex;gap:10px}.main .go{flex:1;font-size:24px;padding:6px 8px}
+.main{display:flex;gap:10px;margin-bottom:5px}.main .go{flex:1;font-size:24px;padding:6px 8px}
 #more{font-size:19px;white-space:nowrap;background:#0b8a4b;box-shadow:0 5px 0 #065a30}
 #hud .chips{display:flex;gap:6px;margin-top:4px}#hud .chips i{font-style:normal;font-weight:700;font-size:15px;padding:2px 9px;border-radius:9px;background:#3a1a10cc;text-shadow:none}#hud .chips .s{background:#ffc93c;color:#3a1a10}
 .dz .foe{fill:#38b6ff;stroke:#fff;stroke-width:1}
@@ -69,8 +70,9 @@ h1{font-size:clamp(46px,13vw,76px);line-height:1;margin:0;color:#fff;text-shadow
 .list{flex:1;width:min(100%,900px);overflow-y:auto;touch-action:pan-y;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;align-content:start;grid-auto-rows:max-content;padding-bottom:24px}
 .list div{background:#fff;border-radius:14px;overflow:hidden;text-align:start}.list h3{margin:0;padding:8px 12px 5px;font:400 21px/1.15 Lalezar,Tahoma,sans-serif}.list p{margin:0;padding:7px 12px 11px;font-size:15px;line-height:1.45}
 .list .no{background:#fff6;color:#3a1a10a8}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.card .row{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.row>*{background:#fff;font-size:18px;padding:4px 8px}.card .row>*{font-size:16px;padding:4px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.card .row{gap:8px}
+.row>*{background:#fff;font-size:18px;padding:4px 8px}.card .row>*{font-size:17px;padding:4px}.card .row #tw{grid-column:1/-1;background:#1d1d1f;color:#fff;font-size:20px;box-shadow:none}
+@media(max-height:680px) and (max-width:599px){.panel#over{padding-block:10px}.card{padding:12px 16px 14px;gap:6px}.card .top{height:23vh}.card b{font-size:50px}}
 </style>
 <div id="game">
 <div id="hud" hidden><div><b><span id="score" style="font-weight:400">0</span> <small style="font-size:24px">كم</small></b><span id="sub"></span><div class="chips" id="bag"></div></div>
@@ -79,7 +81,7 @@ h1{font-size:clamp(46px,13vw,76px);line-height:1;margin:0;color:#fff;text-shadow
 <div class="panel" id="start"><h1>الفنك المتجول</h1><p>رحلة عبر ولايات الجزائر الـ69</p>
 <div class="low"><p id="how">اسحب يمينًا ويسارًا، وإلى الأعلى للقفز</p><button class="go" id="play">اجرِ!</button><button id="open1">ألبوم الولايات</button></div></div>
 <div class="panel" id="over" hidden><div class="card"><div class="top"><div class="face"></div><svg id="big" class="dz" viewBox="0 0 100 100" role="img" aria-label="خريطة الطريق الذي قطعته"></svg></div><h2 id="ot">صدمتك سيارة!</h2><b><span id="os">0</span> <small>كم</small></b><strong id="ow"></strong><div class="way" id="way" aria-hidden="true"></div><p id="od"></p><div class="main"><button class="go" id="more" hidden></button><button class="go" id="again">مرة أخرى</button></div>
-<div class="row"><button id="share">تحدَّ صديقًا</button><button id="copy">انسخ</button><button id="open2">الألبوم</button></div></div></div>
+<div class="row"><a class="go" id="tw" target="_blank" rel="noopener">شارك النتيجة في تويتر</a><button id="share">تحدَّ صديقًا</button><button id="open2">الألبوم</button></div></div></div>
 <div class="panel" id="album" hidden><header><h2>ألبوم الولايات<small id="count"></small></h2><button id="close">رجوع</button></header><div class="list" id="list"></div></div>
 <div class="panel" id="pic" hidden><img id="shot" alt="صورة النتيجة"><p>اضغط مطولًا على الصورة لحفظها، ثم أرفقها بالتغريدة</p><div class="row"><a class="go" id="save" download="fennec-result.jpg">احفظ الصورة</a><a class="go" id="x" target="_blank" rel="noopener">افتح X</a></div><button id="shut">رجوع</button></div>
 </div>
@@ -373,10 +375,9 @@ function finish(why){hud();$('more').hidden=!meat;$('more').textContent=`أكم�
  const times=caps===1?'مرة واحدة':caps===2?'مرتين':caps+' مرات';
  $('od').textContent=(rival?(k>rival.k?`تجاوزت صديقك بـ${k-rival.k} كم! `:`بقي ${rival.k-k} كم لتلحق بصديقك. `):'')+`زرت ${seen} من 69 ولاية. `+(fresh?`بطاقات جديدة: ${fresh}. `:'')+(caps?`بلغت العاصمة ${times}. `:'')+`أكلت ${eaten} تمرة. `+(rec?'رقم قياسي جديد!':'أفضل نتيجة: '+best+' كم');
  txt=`قطعت ${k} كم مع الفنك المتجول ووصلت إلى ${wil(stage)} (${seen} من 69)${caps?`، وبلغت العاصمة ${times}`:''} 🦊🇩🇿 هل تتجاوزني؟`;
- if(LINK)txt+='\n'+LINK+'#c-'+k;$('x').href='https://x.com/intent/post?text='+encodeURIComponent(txt);
+ if(LINK)txt+='\n'+LINK+'#c-'+k;$('x').href=$('tw').href='https://x.com/intent/post?text='+encodeURIComponent(txt);
  {const m=$('map').cloneNode(true);m.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));$('big').innerHTML=m.innerHTML}
  shot=null;const town=wil(stage).replace('ولاية ','');setTimeout(()=>picture(k,town,seen).then(b=>{if(!b)return;shot=new File([b],'fennec-result.jpg',{type:'image/jpeg'});URL.revokeObjectURL(shotURL);shotURL=URL.createObjectURL(b);$('shot').src=$('save').href=shotURL}).catch(()=>{}),350);
- $('copy').textContent='انسخ';
  setTimeout(()=>{if(mode==='dead')$('over').hidden=false},950)}
 let txt='';
 function step(dt){
@@ -436,7 +437,6 @@ $('snd').onclick=()=>{mute=!mute;$('wave').style.display=mute?'none':'';$('snd')
 // نافذة المشاركة في الهاتف ترسل الصورة والنص معًا؛ وإن لم تتوفر تظهر الصورة للحفظ
 $('share').onclick=async()=>{const d={files:[shot],text:txt};if(shot&&navigator.canShare&&navigator.canShare(d)){try{await navigator.share(d);return}catch(e){if(e.name==='AbortError')return}}$('pic').hidden=false};
 $('shut').onclick=()=>$('pic').hidden=true;
-$('copy').onclick=()=>navigator.clipboard.writeText(txt).then(()=>$('copy').textContent='نُسخت',()=>$('copy').textContent='تعذّر النسخ');
 const intro=()=>{setRival();$('how').textContent=(rival?`صديقك وصل إلى ${rival.town} (${rival.k} كم). هل تتجاوزه؟`:'اسحب يمينًا ويسارًا، وإلى الأعلى للقفز'+(best?`. أفضل نتيجة: ${best} كم`:''))};intro();addEventListener('hashchange',intro);
 requestAnimationFrame(frame);
 }}
