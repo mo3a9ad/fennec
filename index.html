@@ -3,6 +3,7 @@
 <title>الفنك المتجول</title>
 <meta name="claude:search" content="لعبة جري ثلاثية الأبعاد بلا نهاية: فنك رحّالة يجري ويقفز بين السيارات عبر ولايات الجزائر الـ69، مع خريطة رادار ودرع ولحم للمتابعة وألبوم بطاقات للولايات وتحدي الأصدقاء. A 3D endless runner in Arabic: steer and jump a fennec fox through traffic across all 69 Algerian wilayas, with a live mini-map, shields, continues, a collectible card album and friend challenges by link.">
 <meta property="og:title" content="الفنك المتجول"><meta property="og:description" content="اجرِ مع الفنك عبر ولايات الجزائر الـ69. إلى أي ولاية تصل؟"><meta property="og:type" content="website"><meta property="og:url" content="https://mo3a9ad.github.io/fennec/"><meta property="og:image" content="https://mo3a9ad.github.io/fennec/fennec-card.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffdf9e"><meta name="mobile-web-app-capable" content="yes">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -79,11 +80,11 @@ h1{font-size:clamp(46px,13vw,76px);line-height:1;margin:0;color:#fff;text-shadow
 <div id="btns"><button id="snd" aria-label="الصوت"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="wave" d="M17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12"/></svg></button><button id="pau" aria-label="توقيف مؤقت"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button></div><svg id="map" class="dz" viewBox="0 0 100 100" role="img" aria-label="خريطة الجزائر وموقع الفنك"><path class="land" d="M82.8 2.9L82.9 3.4L81.1 5.1L81.8 5.9L81.3 8.9L82 12.1L81.4 13.3L81.3 14.6L80.7 15.5L79.4 16.3L78 17.8L77.8 19.4L79 22.5L80.5 23.3L81.1 24.1L81.7 26.2L85 28.7L87.2 38.4L86.3 39.1L87.4 40.7L88.6 44L88.6 47.3L89.1 51.4L88.3 54.4L89 56.4L88.9 57.5L88.8 57.9L87.1 59.1L86.8 60.1L89.5 64.4L90 67.3L90.7 68.3L91.3 68.9L92.7 68.5L96.7 69.9L98.7 74L77.7 88L69.6 95.7L58.2 98L57.2 97.2L57.9 96L57.7 93.8L56.7 93.1L53.9 92.3L53.1 91.3L51.7 91.2L50.6 90.7L50.2 89.7L48.1 88.3L48.1 86.8L19.1 65.4L2 54L2 47L2.2 46.4L8.8 41.9L9.5 41.6L11.8 41.9L12.4 40.6L15.7 40.4L17.2 39.9L18.4 38.8L19.4 37.2L22.5 36L24 34.8L25.4 34.7L25.7 34L24.7 33.3L25 32.4L24.7 31.1L25.1 30.7L26.6 30.6L28.6 29.9L29.2 28.7L30.9 28.4L36.9 28.5L36.9 27.3L37.7 26.6L37.5 26.1L35.9 24.9L34.8 22.1L34.8 18.5L34.3 16.5L34.6 16L34 15.2L34.3 14.5L32.7 13.3L32.3 12.6L33.7 12.7L34.9 12.2L38.4 9.6L40.7 8.6L42.5 8.7L44.1 7L48.6 5.1L54.8 4.7L56.6 3.7L59.2 3.6L60.4 3.1L64.9 3.1L67.5 4.4L71.1 3.3L73 2.1L75.1 3L76.6 2.7L76.4 2.1L77.5 2.2L79.7 3.3L82.8 2.9z"/><g id="dots"></g><polyline id="trail" class="way1"/><line id="live" class="way1"/><circle id="foe" class="foe" r="2.2" visibility="hidden"/><g id="me" class="me"><circle class="ping" r="3"/><circle r="2.7"/></g></svg></div>
 <div id="msg" role="status"></div>
 <div class="panel" id="start"><h1>الفنك المتجول</h1><p>رحلة عبر ولايات الجزائر الـ69</p>
-<div class="low"><p id="how">اسحب يمينًا ويسارًا، وإلى الأعلى للقفز</p><button class="go" id="play">اجرِ!</button><button id="open1">ألبوم الولايات</button></div></div>
+<div class="low"><p id="how">اسحب يمينًا ويسارًا، وإلى الأعلى للقفز</p><button class="go" id="play">ابدأ</button><button id="open1">ألبوم الولايات</button></div></div>
 <div class="panel" id="over" hidden><div class="card"><div class="top"><div class="face"></div><svg id="big" class="dz" viewBox="0 0 100 100" role="img" aria-label="خريطة الطريق الذي قطعته"></svg></div><h2 id="ot">صدمتك سيارة!</h2><b><span id="os">0</span> <small>كم</small></b><strong id="ow"></strong><div class="way" id="way" aria-hidden="true"></div><p id="od"></p><div class="main"><button class="go" id="more" hidden></button><button class="go" id="again">مرة أخرى</button></div>
-<div class="row"><a class="go" id="tw" target="_blank" rel="noopener">شارك النتيجة في تويتر</a><button id="share">تحدَّ صديقًا</button><button id="open2">الألبوم</button></div></div></div>
+<div class="row"><button id="tw">شارك النتيجة في تويتر</button><button id="share">تحدَّ صديقًا</button><button id="open2">الألبوم</button></div></div></div>
 <div class="panel" id="album" hidden><header><h2>ألبوم الولايات<small id="count"></small></h2><button id="close">رجوع</button></header><div class="list" id="list"></div></div>
-<div class="panel" id="pic" hidden><img id="shot" alt="صورة النتيجة"><p>اضغط مطولًا على الصورة لحفظها، ثم أرفقها بالتغريدة</p><div class="row"><a class="go" id="save" download="fennec-result.jpg">احفظ الصورة</a><a class="go" id="x" target="_blank" rel="noopener">افتح X</a></div><button id="shut">رجوع</button></div>
+<div class="panel" id="pic" hidden><img id="shot" alt="صورة النتيجة"><p>احفظ الصورة، ثم افتح X وأرفقها بالتغريدة الجاهزة</p><div class="row"><a class="go" id="save" download="fennec-result.jpg">احفظ الصورة</a><a class="go" id="x" target="_blank" rel="noopener">افتح X</a></div><button id="shut">رجوع</button></div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -163,12 +164,36 @@ const F=new T.Group(),body=new T.Group(),head=new T.Group(),tail=new T.Group(),l
  // ذيل كثيف بطرف كريمي
  tail.position.set(0,.8,.55);tail.add(sculpt((d,q)=>{const t=(d.z+1)/2,r=.2*(.55+.75*t);q.set(d.x*r,d.y*r+.4*t*t,t*1.12)},(d,c)=>{const t=(d.z+1)/2+.045*Math.sin(Math.atan2(d.y,d.x)*6);c.copy(O).lerp(OD,.75*ss(t,.15,.7)).lerp(CR,ss(t,.72,.78))},d=>.04+.075*ss(d.z,-.8,0)));
  for(const[x,z]of[[-.17,-.36],[.17,-.36],[-.2,.42],[.2,.42]]){const l=new T.Group(),hd=z>0;l.position.set(x,.55,z);l.add(sculpt((d,q)=>{const up=Math.max(0,d.y);q.set(d.x*(.072+.05*up*(hd?1.4:.6)),d.y*.3,d.z*(.078+.1*up*(hd?1.4:.5)))},(d,c)=>c.copy(O).lerp(BR,ss(-d.y,.3,.42)),.022,0,-.21,0),el(0x5a3524,0,-.5,-.05,.082,.052,.125));legs.push(l);body.add(l)}
- // الرحّالة: شاش أزرق على الرقبة وحقيبة جلدية
- const ind=0x2a4fa8,ind2=0x3f6bc9;
- for(const[y,R0,c]of[[1.0,.23,ind],[.93,.265,ind2]]){const k=mesh(new T.TorusGeometry(R0,.07,12,28),c,0,y,-.44);k.rotation.x=Math.PI/2+.5;body.add(k)}
- const cape=new T.Group();cape.position.set(.1,1.03,-.24);cape.add(bx(.22,.03,.62,ind,0,0,.3),bx(.18,.03,.5,ind2,.1,-.03,.24));body.add(cape);legs.cape=cape;
- const bag=(function(...a){const g=new T.Group();g.add(...a);return g})(bx(.15,.32,.42,0x8c4a22,0,0,0,.9,.95),bx(.18,.16,.45,0xa65a2b,0,.1,0),bx(.03,.08,.09,0xf0c24b,.095,.03,0));bag.position.set(.4,.64,.12);bag.rotation.z=.12;body.add(bag);
- const strap=mesh(new T.TorusGeometry(.355,.024,6,34),0x6d3817,0,.76,.1);strap.rotation.y=.12;body.add(strap);
+ // أزياء المناطق: تتبدل حسب الولاية، والحقيبة ثابتة
+ const cloth=(o)=>new T.MeshLambertMaterial({side:T.DoubleSide,...o});
+ const weave=(f,w=256,q=128)=>tex(w,q,f);
+ // رداء يغطي الظهر والجانبين، ثم ذيل يرفرف
+ const robe=(m,len=.6)=>{const s=mesh(new T.SphereGeometry(1,36,18,0,Math.PI*2,0,Math.PI*len),m,0,.735,.07);s.scale.set(.385,.4,.7);return s};
+ const edge=(c,len=.6)=>{const a=Math.PI*len,e=mesh(new T.TorusGeometry(1,.035,8,44),c,0,.735+.4*Math.cos(a),.07);e.rotation.x=Math.PI/2;e.scale.set(.385*Math.sin(a)*1.02,.7*Math.sin(a)*1.02,.7);return e};
+ const flap=(m1,m2,w=.22,l=.62)=>{const c=new T.Group();c.position.set(.02,1.05,-.2);c.add(bx(w,.03,l,m1,0,0,l/2),bx(w*.8,.03,l*.8,m2,.08,-.03,l*.4));return c};
+ const collar=(c1,c2)=>[[.985,.27,c1],[.9,.315,c2]].map(([y,R0,c])=>{const k=mesh(new T.TorusGeometry(R0,.07,12,28),c,0,y,-.44);k.rotation.x=Math.PI/2+.5;return k});
+ const hood=(m)=>{const k=mesh(new T.SphereGeometry(1,20,14),m,0,1.02,-.16);k.scale.set(.25,.15,.24);k.rotation.x=-.35;const tip=mesh(new T.ConeGeometry(.13,.3,14),m,0,.99,.12);tip.rotation.x=Math.PI/2+.35;return[k,tip]};
+ const turban=(c1,c2)=>[[.2,.315,c1,.12],[.285,.27,c2,-.1],[.36,.19,c1,.08]].map(([y,R0,c,t])=>{const k=mesh(new T.TorusGeometry(R0,.07,10,28),c,0,y,.02);k.rotation.x=Math.PI/2+t;return k}).concat(el(c2,0,.36,.02,.18,.09,.18));
+ // قلنسوة تغطي مؤخرة الرأس بين الأذنين
+ const cowl=(m,rim)=>{const g=new T.Group();g.position.set(0,.03,.03);g.rotation.x=.62;const d=mesh(new T.SphereGeometry(1,32,14,0,Math.PI*2,0,Math.PI*.44),m);d.scale.set(.475,.44,.45);const e=mesh(new T.TorusGeometry(1,.075,8,40),rim,0,.44*Math.cos(Math.PI*.44),0);e.rotation.x=Math.PI/2;e.scale.set(.465,.44,.5);const tip=mesh(new T.ConeGeometry(.13,.26,14),m,0,.45,.06);tip.rotation.x=.5;g.add(d,e,tip);return[g]};
+ const chechia=(c)=>{const g=new T.Group();g.position.set(0,.31,.02);g.rotation.x=.08;g.add(mesh(new T.CylinderGeometry(.165,.19,.2,22),c,0,.1,0),bx(.025,.025,.2,0x1a1414,0,.21,.1),el(0x1a1414,0,.13,.2,.03,.09,.03));return g};
+ const wabr=weave((g,w,q)=>{g.fillStyle='#8a6038';g.fillRect(0,0,w,q);for(let i=0;i<900;i++){g.fillStyle=i%2?'#9a7046':'#7a532e';g.fillRect(Math.random()*w,Math.random()*q,1.5,5)}}),
+  kach=weave((g,w,q)=>{for(let x=0;x<w;x+=16){g.fillStyle=x%32?'#5a4636':'#7b6450';g.fillRect(x,0,16,q);g.fillStyle='#d9c9ae';g.fillRect(x,0,2,q)}}),
+  kab=weave((g,w,q)=>{const c=['#d8332a','#ffc72c','#d8332a','#161214','#f47b20','#ffc72c','#d8332a','#161214'];for(let y=0;y<q;y+=8){g.fillStyle=c[(y/8)%8];g.fillRect(0,y,w,8);if((y/8)%8===3){g.fillStyle='#fff6e2';for(let x=0;x<w;x+=16){g.beginPath();g.moveTo(x,y+7);g.lineTo(x+8,y+1);g.lineTo(x+16,y+7);g.fill()}}}}),
+  gold=weave((g,w,q)=>{g.fillStyle='#6d1230';g.fillRect(0,0,w,q);g.strokeStyle='#f0c24b';g.lineWidth=3;for(let x=0;x<w;x+=32){g.beginPath();g.arc(x+16,q*.72,10,0,7);g.stroke();g.beginPath();g.arc(x+16,q*.4,5,0,7);g.stroke()}g.fillStyle='#f0c24b';g.fillRect(0,q*.92,w,q*.08)});
+ const W1=cloth({color:0xf6f1e6}),W2=cloth({color:0xe6decd}),IN=cloth({color:0x2a4fa8}),IN2=cloth({color:0x3f6bc9}),SH=cloth({color:0x2f5f9e}),mw=cloth({map:wabr}),mk=cloth({map:kach}),mb=cloth({map:kab}),mg=cloth({map:gold});
+ const looks={tuareg:{b:[robe(IN,.5),...collar(IN,IN2)],f:flap(IN,IN2),h:turban(IN,IN2)},
+  touat:{b:[robe(W1,.6),...collar(W1,W2)],f:flap(W1,W2,.26,.5),h:turban(W1,W2)},
+  wabr:{b:[robe(mw,.62),...hood(mw),...collar(mw,mw)],f:flap(mw,mw,.34,.5),h:cowl(mw,0x6d4a2a)},
+  chaoui:{b:[robe(mk,.62),...hood(mk),...collar(mk,mk)],f:null,h:cowl(mk,0xd9c9ae)},
+  east:{b:[robe(mg,.5),edge(0xf0c24b,.5),...collar(0x6d1230,0xf0c24b)],f:null,h:[chechia(0xb3202c)]},
+  kabyle:{b:[robe(mb,.56),...collar(0xffc72c,0xd8332a)],f:flap(mb,mb,.3,.5),h:turban(0xffc72c,0xd8332a).slice(0,2).concat(el(0xd8332a,0,.3,.03,.2,.08,.2))},
+  west:{b:[robe(W1,.6),edge(0xe0b040,.6),...hood(W1),...collar(W1,0xe0b040)],f:flap(W1,W1,.34,.52),h:cowl(W1,0xe0b040)},
+  algiers:{b:[robe(SH,.52),edge(0x234a7e,.52),...collar(SH,0xf6f1e6)],f:null,h:[chechia(0xc8202a)]}};
+ for(const k in looks){const l=looks[k];l.bg=new T.Group();l.bg.add(...l.b);if(l.f)l.bg.add(l.f);l.hg=new T.Group();if(l.h.length)l.hg.add(...l.h);l.bg.visible=l.hg.visible=k==='tuareg';body.add(l.bg);head.add(l.hg)}
+ legs.looks=looks;legs.look='tuareg';
+ const bag=(function(...a){const g=new T.Group();g.add(...a);return g})(bx(.15,.32,.42,0x8c4a22,0,0,0,.9,.95),bx(.18,.16,.45,0xa65a2b,0,.1,0),bx(.03,.08,.09,0xf0c24b,.095,.03,0));bag.position.set(.46,.62,.12);bag.rotation.z=.12;body.add(bag);
+ const strap=mesh(new T.TorusGeometry(.41,.024,6,34),0x6d3817,0,.76,.1);strap.rotation.y=.12;body.add(strap);
  head.scale.setScalar(1.14);body.add(head,tail);F.add(body,blob(.55,.95));S.add(F)}
 
 
@@ -253,6 +278,8 @@ function km(){const a=kmAt(stage),b=kmAt(stage+1),p=at(stage);return Math.floor(
 const wil=n=>{const i=idx(n);return i===LAST?stages[i][1]:'ولاية '+stages[i][1]};
 let mode='menu',time=0,sky=0,dist=0,eaten=0,v=0,x=0,tx=0,gap=0,free=1,stage=0,dead=0,shake=0,menuK=1,best=0,last=0,flash;
 const zones='s0 s0 h0 h0 h0 s0 s0 o0 s0 o0 s0 o0 o0 o0 t2 t2 t2 o2 o2 s2 o2 o2 m5 n5 n5 t5 t5 p5 f5 f5 c5 f5 c5 r5 r5 c6 c6 n5 t5 t2 t2 p6 n6 n6 c6 m2 t2 t2 p2 n2 n2 s2 t2 t7 f7 c7 p7 c7 p8 f8 c8 p8 r8 n4 r4 n4 p4 c4 c4'.split(' '),biome=()=>biomes[zones[idx(stage)][0]];
+const lookOf=i=>{const z=+zones[i][1];return i<6?'tuareg':i<14?'touat':z===2?'wabr':z===6?'kabyle':z===7||z===8?'west':z===4?'algiers':i>28&&i<35?'east':'chaoui'};
+let pop=0;function wear(i,quiet){const k=lookOf(i);if(k===legs.look)return;const o=legs.looks;o[legs.look].bg.visible=o[legs.look].hg.visible=false;o[k].bg.visible=o[k].hg.visible=true;legs.look=k;if(!quiet)pop=.45}
 const props=[],free2={};
 function dress(p,z){const u=p.userData;if(u.o){p.remove(u.o);(free2[u.t]=free2[u.t]||[]).push(u.o)}
  const b=biome(),m=u.s<0&&b.left||b.mix;let r=Math.random()*Object.values(m).reduce((a,c)=>a+c),t;for(t in m)if((r-=m[t])<0)break;
@@ -324,7 +351,7 @@ const keys={},LIM=LANE*1.32,say=(t,ms=1100)=>{$('msg').textContent=t;$('msg').st
 function start(){try{ac=ac||new(window.AudioContext||webkitAudioContext)();if(!out){out=ac.createDynamicsCompressor();out.connect(ac.destination)}ac.resume();decode();stopLoop(.1)}catch(e){}
  clearRoad();jt=-1;jq=shield=lastLog=beaten=false;meat=safe=fresh=0;soft=99;goldAt=rnd(24,34);meatAt=rnd(12,18);bubble.visible=false;chips();
  mode='run';time=sky=dist=eaten=x=tx=dead=shake=stage=0;v=speed(0);free=1;weather(0,0);for(let z=-46;z>-150;z-=32)row(z);gap=30;setSign(wil(0));gate.position.z=-60;for(const p of props){p.visible=true;dress(p)}body.rotation.set(0,0,0);F.position.y=0;
- $('start').hidden=$('over').hidden=$('pic').hidden=$('album').hidden=true;visit(0);$('hud').hidden=false;$('msg').style.opacity=0;hud();if(document.activeElement)document.activeElement.blur()}
+ $('start').hidden=$('over').hidden=$('pic').hidden=$('album').hidden=true;visit(0);wear(0,1);pop=0;$('hud').hidden=false;$('msg').style.opacity=0;hud();if(document.activeElement)document.activeElement.blur()}
 // خريطة الرادار: موضع كل ولاية على الخريطة بترتيب الرحلة
 const spots=[[69.7,94.9],[47.1,85.6],[68.6,77.9],[87.1,68.5],[82.3,58.3],[54.3,54.5],[41.3,50.9],[43.8,43.6],[4.5,52.0],[32.5,39.0],[32.3,31.1],[56.2,36.6],[67.6,29.3],[59.9,26.5],[56.1,19.5],[57.9,14.9],[59.1,17.7],[66.4,16.2],[71.0,23.2],[74.8,21.9],[70.4,18.7],[69.5,14.0],[69.4,12.0],[71.6,10.2],[76.1,10.9],[80.4,14.5],[80.7,11.0],[76.0,8.5],[79.9,6.3],[81.6,3.8],[79.0,3.1],[77.5,5.4],[75.0,3.2],[73.6,5.9],[72.0,5.5],[69.7,3.5],[66.4,3.9],[68.0,6.9],[67.8,11.1],[63.9,9.4],[62.2,12.0],[65.0,7.5],[60.9,5.9],[61.6,4.1],[59.0,3.8],[55.6,8.4],[56.3,10.8],[53.5,12.0],[48.9,11.2],[52.5,17.9],[47.5,20.2],[45.3,24.3],[41.2,22.3],[36.8,17.3],[36.5,13.8],[37.3,11.6],[39.7,12.2],[39.7,9.4],[43.3,11.0],[43.4,14.1],[43.1,8.2],[45.3,9.2],[48.9,7.0],[51.2,9.9],[51.9,6.5],[55.6,6.5],[55.9,5.4],[54.1,4.7],[57.0,3.9]];let drawn=-1;
 $('dots').innerHTML=spots.map(([a,b],i)=>`<circle class="dot${i===LAST?' cap':''}" cx="${a}" cy="${b}" r="${i===LAST?1.7:.95}"/>`).join('');
@@ -354,13 +381,19 @@ function crash(c){mode='dead';dead=0;shake=calm?0:.6;tone(220,40,.5,.4,'sawtooth
 // رابط اللعبة يضاف إلى التغريدة عندما تكون على موقعك
 const LINK=/^https?:$/.test(location.protocol)&&!/claude|anthropic/.test(location.hostname)?location.origin+location.pathname.replace(/index\.html$/,''):'';
 const face=new Image();face.src='fennec-card.jpg';let shot=null,shotURL='';
-async function picture(k,town,seen){try{await Promise.all([face.decode().catch(()=>{}),document.fonts.load('60px Lalezar','فنك'),document.fonts.load('700 30px Tajawal','فنك')])}catch(e){}
+function portrait(){const c=document.createElement('canvas'),g=c.getContext('2d'),w=box0.clientWidth,H=box0.clientHeight,q=new T.PerspectiveCamera(60,w/H,.5,420),hide=[...cars.map(c=>c.g),...dates,...items.map(o=>o.g),gate,bubble].filter(o=>o.visible),old=[F.rotation.y,F.position.x,F.position.y,body.rotation.clone(),body.scale.x];c.width=980;c.height=360;
+ // العرض ثابت، ثم يُقص شريط من منتصف الإطار
+ q.fov=2*Math.atan(Math.tan(.67)*H/w)*180/Math.PI;let ch=w*360/980;if(ch>H){q.fov=2*Math.atan(Math.tan(.67)*360/980)*180/Math.PI;ch=H}q.updateProjectionMatrix();q.position.set(.35,1.62,4.6);q.lookAt(.05,1.36,0);
+ hide.forEach(o=>o.visible=false);F.rotation.y=2.72;F.position.x=F.position.y=0;F.children[1].position.y=.03;body.rotation.set(0,0,0);body.position.y=0;body.scale.setScalar(1);body.visible=true;head.rotation.z=.07;legs.forEach(l=>l.rotation.x=0);tail.rotation.set(.5,.35,0);for(const s of[-1,1]){legs['e'+s].rotation.x=.08;legs['i'+s].scale.y=1}
+ R.render(S,q);const s=box0.style,gr=g.createLinearGradient(0,0,0,360);gr.addColorStop(0,s.getPropertyValue('--top'));gr.addColorStop(.62,s.getPropertyValue('--hor'));g.fillStyle=gr;g.fillRect(0,0,980,360);const D=R.domElement,k=D.width/w,cw=ch*980/360;g.drawImage(D,(w-cw)/2*k,(H-ch)/2*k,cw*k,ch*k,0,0,980,360);
+ hide.forEach(o=>o.visible=true);F.rotation.y=old[0];F.position.x=old[1];F.position.y=old[2];body.rotation.copy(old[3]);body.scale.setScalar(old[4]);R.render(S,cam);return c}
+async function picture(k,town,seen,snap){try{await Promise.all([face.decode().catch(()=>{}),document.fonts.load('60px Lalezar','فنك'),document.fonts.load('700 30px Tajawal','فنك')])}catch(e){}
  const W=1080,H=1350,c=document.createElement('canvas'),g=c.getContext('2d');c.width=W;c.height=H;
  const s=g.createLinearGradient(0,0,0,H);s.addColorStop(0,'#2f9bd6');s.addColorStop(.42,'#ffdf9e');s.addColorStop(1,'#eebc78');g.fillStyle=s;g.fillRect(0,0,W,H);
  const box=(x,y,w,h,q)=>{g.beginPath();g.moveTo(x+q,y);g.arcTo(x+w,y,x+w,y+h,q);g.arcTo(x+w,y+h,x,y+h,q);g.arcTo(x,y+h,x,y,q);g.arcTo(x,y,x+w,y,q);g.closePath()};
  const say2=(t,x,y,f,col,max)=>{g.font=f;g.fillStyle=col;g.fillText(t,x,y,max)},L='Lalezar,Tahoma,sans-serif';g.direction='rtl';g.textAlign='center';g.textBaseline='alphabetic';
  say2('الفنك المتجول',W/2,126,'104px '+L,'#3a1a10',980);say2('الفنك المتجول',W/2,120,'104px '+L,'#fff',980);
- if(face.naturalWidth){g.save();box(50,170,980,360,34);g.clip();const z=980/face.naturalWidth,fh=face.naturalHeight*z;g.drawImage(face,50,170-(fh-360)*.08,980,fh);g.restore()}
+ if(snap){g.save();box(50,170,980,360,34);g.clip();g.drawImage(snap,50,170);g.restore()}else if(face.naturalWidth){g.save();box(50,170,980,360,34);g.clip();const z=980/face.naturalWidth,fh=face.naturalHeight*z;g.drawImage(face,50,170-(fh-360)*.08,980,fh);g.restore()}
  g.fillStyle='#fff3d8';box(50,560,980,670,34);g.fill();
  g.save();g.translate(80,590);g.scale(6.1,6.1);g.lineJoin=g.lineCap='round';const land=new Path2D(document.querySelector('#map .land').getAttribute('d'));g.fillStyle='#3a1a10';g.fill(land);g.lineWidth=.8;g.strokeStyle='#c98d52';g.stroke(land);
  const n=Math.min(stage,LAST);g.strokeStyle='#ffc93c';g.lineWidth=1;g.beginPath();spots.slice(0,n+1).forEach((p,i)=>i?g.lineTo(...p):g.moveTo(...p));const me=[+$('live').getAttribute('x2'),+$('live').getAttribute('y2')];if(stage<LAST)g.lineTo(...me);g.stroke();
@@ -375,9 +408,10 @@ function finish(why){hud();$('more').hidden=!meat;$('more').textContent=`أكم�
  const times=caps===1?'مرة واحدة':caps===2?'مرتين':caps+' مرات';
  $('od').textContent=(rival?(k>rival.k?`تجاوزت صديقك بـ${k-rival.k} كم! `:`بقي ${rival.k-k} كم لتلحق بصديقك. `):'')+`زرت ${seen} من 69 ولاية. `+(fresh?`بطاقات جديدة: ${fresh}. `:'')+(caps?`بلغت العاصمة ${times}. `:'')+`أكلت ${eaten} تمرة. `+(rec?'رقم قياسي جديد!':'أفضل نتيجة: '+best+' كم');
  txt=`قطعت ${k} كم مع الفنك المتجول ووصلت إلى ${wil(stage)} (${seen} من 69)${caps?`، وبلغت العاصمة ${times}`:''} 🦊🇩🇿 هل تتجاوزني؟`;
- if(LINK)txt+='\n'+LINK+'#c-'+k;$('x').href=$('tw').href='https://x.com/intent/post?text='+encodeURIComponent(txt);
+ if(LINK)txt+='\n'+LINK+'#c-'+k;$('x').href='https://x.com/intent/post?text='+encodeURIComponent(txt);
  {const m=$('map').cloneNode(true);m.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));$('big').innerHTML=m.innerHTML}
- shot=null;const town=wil(stage).replace('ولاية ','');setTimeout(()=>picture(k,town,seen).then(b=>{if(!b)return;shot=new File([b],'fennec-result.jpg',{type:'image/jpeg'});URL.revokeObjectURL(shotURL);shotURL=URL.createObjectURL(b);$('shot').src=$('save').href=shotURL}).catch(()=>{}),350);
+ let snap=null;try{snap=portrait();document.querySelector('.card .face').style.background=`url(${snap.toDataURL('image/jpeg',.85)}) 44% 50%/cover`}catch(e){}
+ shot=null;const town=wil(stage).replace('ولاية ','');setTimeout(()=>picture(k,town,seen,snap).then(b=>{if(!b)return;shot=new File([b],'fennec-result.jpg',{type:'image/jpeg'});URL.revokeObjectURL(shotURL);shotURL=URL.createObjectURL(b);$('shot').src=$('save').href=shotURL}).catch(()=>{}),350);
  setTimeout(()=>{if(mode==='dead')$('over').hidden=false},950)}
 let txt='';
 function step(dt){
@@ -396,7 +430,7 @@ function step(dt){
  dates=dates.filter(d=>{d.position.z+=rel;d.rotation.y+=dt*4;const p=d.position;if(Math.abs(p.z)<.9&&Math.abs(p.x-x)<.95){eaten++;tone(660,1320,.1,.13);S.remove(d);dpool.push(d);return false}if(p.z>8){S.remove(d);dpool.push(d);return false}return true});
  items=items.filter(o=>{const p=o.g.position;p.z+=rel;o.g.rotation.y+=dt*3;if(Math.abs(p.z)<1&&Math.abs(p.x-x)<1.1){S.remove(o.g);if(o.it==='meat'){meat=Math.min(3,meat+1);say('لحم! فرصة للمتابعة',1300);tone(330,990,.28,.17,'triangle')}else{shield=true;say('درع!',1100);tone(780,1560,.3,.15)}chips();return false}if(p.z>8){S.remove(o.g);return false}return true});
  const nx=at(stage+1);if(gate.position.z>20&&dist>nx-140){setSign(wil(stage+1));gate.position.z=-(nx-dist)}
- if(dist>=nx){stage++;const i=idx(stage);visit(i);say(i===LAST?'العاصمة! كل الولايات الـ69':i?wil(stage):'عين قزام! والآن رحلة جديدة',i%LAST?1800:2600);tone(440,880,.3,.15);if(!(i%LAST))tone(660,1320,.5,.15,'sine',ac?ac.currentTime+.18:0)}
+ if(dist>=nx){stage++;const i=idx(stage);visit(i);wear(i);say(i===LAST?'العاصمة! كل الولايات الـ69':i?wil(stage):'عين قزام! والآن رحلة جديدة',i%LAST?1800:2600);tone(440,880,.3,.15);if(!(i%LAST))tone(660,1320,.5,.15,'sine',ac?ac.currentTime+.18:0)}
  scroll(mv);hud();music()}
 function scroll(m){roadT.offset.y=(roadT.offset.y+m*45/400)%1;turfT.offset.y=sandT.offset.y=(sandT.offset.y+m*40/400)%1;vergeT.offset.y=roadT.offset.y;seaT.offset.y=(seaT.offset.y+m*50/400)%1;if(gate.position.z<=20)gate.position.z+=m;
  for(const p of props){p.position.z+=m;if(p.position.z>(p.userData.far?26:14)){p.position.z-=184;p.visible=true;dress(p)}}}
@@ -405,11 +439,11 @@ function frame(now){requestAnimationFrame(frame);let dt=Math.min(.034,(now-last)
  if(mode==='run')step(dt);
  else if(mode==='dead'){dead+=dt;const u=Math.min(1,dead/.95);F.position.y=Math.sin(u*Math.PI)*2.6;body.rotation.x=-u*Math.PI*2;v*=Math.pow(.05,dt);scroll(v*dt);for(const c of cars)c.g.position.z-=6*dt*(1-u)}
  
- F.children[1].position.y=.03-F.position.y;bubble.visible=shield&&mode==='run';bubble.scale.setScalar(1+Math.sin(now/160)*.03);body.visible=!(safe>0&&mode==='run'&&!shield&&now%200<70);
+ F.children[1].position.y=.03-F.position.y;pop=Math.max(0,pop-dt);body.scale.setScalar(1+Math.sin(pop/.45*Math.PI)*.22);bubble.visible=shield&&mode==='run';bubble.scale.setScalar(1+Math.sin(now/160)*.03);body.visible=!(safe>0&&mode==='run'&&!shield&&now%200<70);
  const t=now/1000,run=mode==='run',ph=t*(12+v*.25);
  legs.forEach((l,i)=>l.rotation.x=run&&jt>=0?(i<2?1:-1):run?Math.sin(ph+(i<2?0:2.3)+(i%2)*.5)*.95:0);
  body.position.y=run&&jt>=0?0:run?Math.abs(Math.sin(ph*.5))*.16:Math.sin(t*3)*.015;
- legs.cape.rotation.set(run?.12+Math.sin(ph*.7)*.22:-.75,run?Math.sin(ph*.4)*.2:.2,0);tail.rotation.set(run?.15+Math.sin(ph)*.16:.55,Math.sin(t*(run?9:3))*.3,0);{const b=t%3.7<.13?.08:1;legs['i-1'].scale.y=legs.i1.scale.y=b}head.rotation.z=mode==='menu'?Math.sin(t*1.3)*.13:0;
+ {const f=legs.looks[legs.look].f;if(f)f.rotation.set(run?.12+Math.sin(ph*.7)*.22:-.75,run?Math.sin(ph*.4)*.2:.1,0)}tail.rotation.set(run?.15+Math.sin(ph)*.16:.55,Math.sin(t*(run?9:3))*.3,0);{const b=t%3.7<.13?.08:1;legs['i-1'].scale.y=legs.i1.scale.y=b}head.rotation.z=mode==='menu'?Math.sin(t*1.3)*.13:0;
  for(const s of[-1,1])legs['e'+s].rotation.x=run?.35+Math.sin(ph)*.08:.08+Math.max(0,Math.sin(t*1.7+s))*.12;
  const mk=mode==='menu'?1:0;menuK+=(mk-menuK)*Math.min(1,dt*7);
  F.rotation.y=menuK*2.65;F.position.x=x;
@@ -432,10 +466,14 @@ addEventListener('keydown',e=>{if(/^Arrow|Space/.test(e.code)&&!e.target.closest
  if(e.code==='KeyP'||e.code==='Escape')pause(mode==='run');else if((e.code==='Space'||e.code==='Enter')&&!e.target.closest('button,a')){if(mode==='pause')pause(false);else if(mode==='menu'||!$('over').hidden)start()}});
 addEventListener('keyup',e=>delete keys[e.code]);addEventListener('blur',()=>pause(true));document.addEventListener('visibilitychange',()=>document.hidden&&pause(true));
 $('more').onclick=resume;$('open1').onclick=$('open2').onclick=album;$('close').onclick=()=>$('album').hidden=true;
-$('play').onclick=$('again').onclick=start;$('pau').onclick=()=>pause(mode==='run');
+// ملء الشاشة على الهاتف عند بدء اللعب من الموقع
+const full=()=>{const e=document.documentElement;if(LINK&&matchMedia('(pointer:coarse)').matches&&!document.fullscreenElement&&e.requestFullscreen)try{e.requestFullscreen({navigationUI:'hide'}).catch(()=>{})}catch(_){}};
+$('play').onclick=()=>{full();start()};$('again').onclick=start;$('pau').onclick=()=>pause(mode==='run');
 $('snd').onclick=()=>{mute=!mute;$('wave').style.display=mute?'none':'';$('snd').setAttribute('aria-pressed',mute)};
 // نافذة المشاركة في الهاتف ترسل الصورة والنص معًا؛ وإن لم تتوفر تظهر الصورة للحفظ
-$('share').onclick=async()=>{const d={files:[shot],text:txt};if(shot&&navigator.canShare&&navigator.canShare(d)){try{await navigator.share(d);return}catch(e){if(e.name==='AbortError')return}}$('pic').hidden=false};
+// يُنسخ النص أيضًا احتياطًا، إن أخذ التطبيق الصورة وحدها
+const send=async()=>{try{navigator.clipboard.writeText(txt).catch(()=>{})}catch(e){}const d={files:[shot],text:txt};if(shot&&navigator.canShare&&navigator.canShare(d)){try{await navigator.share(d);return}catch(e){if(e.name==='AbortError')return}}$('pic').hidden=false};
+$('tw').onclick=$('share').onclick=send;
 $('shut').onclick=()=>$('pic').hidden=true;
 const intro=()=>{setRival();$('how').textContent=(rival?`صديقك وصل إلى ${rival.town} (${rival.k} كم). هل تتجاوزه؟`:'اسحب يمينًا ويسارًا، وإلى الأعلى للقفز'+(best?`. أفضل نتيجة: ${best} كم`:''))};intro();addEventListener('hashchange',intro);
 requestAnimationFrame(frame);
